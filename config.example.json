@@ -1,0 +1,1 @@
+{"DB_BACKEND": "mysql", "MYSQL_HOST": "127.0.0.1", "MYSQL_PORT": "3306", "MYSQL_USER": "duanju", "MYSQL_PASSWORD": "改成你的数据库密码", "MYSQL_DB": "duanju", "HOST": "127.0.0.1", "PORT": "8765", "ADMIN_PASSWORD": "改成你的强管理员密码(8-16位)", "SAFETY_API_KEY": "填视觉模型API key(图片机审用,不填则跳过图片检测)", "TOKEN_TTL_DAYS": "30"}

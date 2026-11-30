@@ -1,0 +1,12 @@
+; 宝塔「进程守护管理器」(Supervisor) 配置示例
+; 添加守护进程时可直接粘贴（按实际路径修改）
+[program:duanju]
+directory=/www/wwwroot/duanju
+command=/www/wwwroot/duanju/venv/bin/python server.py
+autostart=true
+autorestart=true
+startsecs=3
+user=www
+environment=PYTHONUNBUFFERED="1"
+stdout_logfile=/www/wwwroot/duanju/data/supervisor.out.log
+stderr_logfile=/www/wwwroot/duanju/data/supervisor.err.log

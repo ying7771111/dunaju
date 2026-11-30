@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#F7F5F2">
+<title>短剧 · 全剧集免费看</title>
+<link rel="icon" type="image/png" href="/static/img/cat-logo.png">
+<link rel="stylesheet" href="/static/css/app.css?v=20261140">
+</head>
+<body>
+<div class="stage">
+  <div class="ambient" aria-hidden="true">
+    <span class="orb orb-a"></span>
+    <span class="orb orb-b"></span>
+    <div class="stage-word" aria-hidden="true">短剧</div>
+  </div>
+
+  <div class="phone" id="phone">
+    <main class="view" id="view" aria-live="polite"></main>
+
+    <nav class="tabbar" id="tabbar" hidden>
+      <a class="tab" data-tab="home" href="#/home">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M3.2 10.4 12 3.3l8.8 7.1"/><path d="M5.6 9v11.7h12.8V9"/><path d="M9.8 20.7v-5.4h4.4v5.4"/>
+        </svg>
+        <span>首页</span>
+      </a>
+      <a class="tab" data-tab="video" href="#/video">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round">
+          <rect x="3.2" y="4.4" width="17.6" height="15.2" rx="4.4"/>
+          <path d="M10.4 9.2 15.2 12l-4.8 2.8z" fill="currentColor" stroke="none"/>
+        </svg>
+        <span>视频</span>
+      </a>
+      <a class="tab tab-pub" data-tab="publish" href="#/publish">
+        <svg viewBox="0 0 24 24" fill="none">
+          <rect x="2.6" y="5.4" width="18.8" height="13.2" rx="4.2" fill="currentColor"/>
+          <path d="M12 9.2v5.6M9.2 12h5.6" stroke="#fff" stroke-width="1.9" stroke-linecap="round"/>
+        </svg>
+        <span>发布</span>
+      </a>
+      <a class="tab" data-tab="mine" href="#/mine">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round">
+          <circle cx="12" cy="8.1" r="3.7"/><path d="M4.7 20.2c.7-3.7 3.6-5.8 7.3-5.8s6.6 2.1 7.3 5.8"/>
+        </svg>
+        <span>我的</span>
+      </a>
+    </nav>
+
+    <div class="overlay" id="overlay"></div>
+    <div class="toast" id="toast" role="status"></div>
+  </div>
+</div>
+
+<script src="/static/js/app.js?v=20261140" defer></script>
+</body>
+</html>

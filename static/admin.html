@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>短剧后台 · 管理</title>
+<link rel="icon" type="image/png" href="/static/img/cat-logo.png">
+<link rel="stylesheet" href="/static/css/admin.css?v=20261138">
+</head>
+<body>
+<div id="login" class="login-wrap" hidden>
+  <div class="login-card">
+    <h1>短剧后台</h1>
+    <p>管理员登录 / 注册</p>
+    <div class="lg-tabs">
+      <button id="tabLogin" class="on">登录</button>
+      <button id="tabReg">注册</button>
+    </div>
+    <input id="lgUser" placeholder="管理员账号" autocomplete="username">
+    <input id="lgPass" type="password" placeholder="密码（8-16 位）" autocomplete="current-password">
+    <input id="lgCdk" placeholder="CDK 码（注册必填）" hidden>
+    <div id="lgErr" class="lg-err"></div>
+    <button id="lgBtn">登录</button>
+    <p class="lg-note">管理员密码由部署者在服务器 config.json 配置；注册 CDK 在后台「CDK 管理」查看与生成</p>
+  </div>
+</div>
+
+<div id="app" class="layout" hidden>
+  <aside class="side">
+    <div class="brand">短剧<b>后台</b></div>
+    <nav>
+      <button class="nav on" data-page="stats">数据看板</button>
+      <button class="nav" data-page="works">视频审核</button>
+      <button class="nav" data-page="vwords">视频违规词库</button>
+      <button class="nav" data-page="comments">评论审核</button>
+      <button class="nav" data-page="crules">评论规则</button>
+      <button class="nav" data-page="cdks">CDK 管理</button>
+    </nav>
+    <div class="side-foot">
+      <span id="adminName">管理员</span>
+      <button id="logout">退出</button>
+    </div>
+  </aside>
+  <main class="main">
+    <header class="top">
+      <h1 id="pageTitle">数据看板</h1>
+      <button id="refresh" class="refresh">刷新</button>
+    </header>
+    <div id="body" class="body"></div>
+  </main>
+</div>
+<script src="/static/js/admin.js?v=20261138" defer></script>
+</body>
+</html>
