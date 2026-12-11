@@ -4,7 +4,7 @@ PyMySQL>=1.1.0
 # 发布视频抽帧（每视频一个图片文件夹 + 首帧做封面）；不装则自动跳过抽帧：
 opencv-python-headless>=4.8.0
 numpy>=1.24
-# 视频机审 OCR 字幕（RapidOCR/ONNX，本地不联网）；不装则跳过字幕违规词检测：
+# 视频机审 OCR 字幕（RapidOCR/ONNX）；不装则跳过字幕违规词检测：
 rapidocr_onnxruntime>=1.3.0
-# 图片违规检测用标准库直连视觉模型接口，无需 openai SDK；
+# 图片违规检测用标准库直连视觉模型接口；
 # 在 config.json 配 SAFETY_API_KEY（或环境变量 SILICONFLOW_API_KEY）后生效，不配则跳过图片机审。
